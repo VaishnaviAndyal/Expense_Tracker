@@ -1,0 +1,122 @@
+body{
+    font-family: "Playwrite NZ Basic", cursive;
+}
+.header{
+    background-color: #476ef7;
+    color: white;
+    padding-left: 25px;
+    font-size: x-large;
+}
+.form-control{
+display: flex;
+justify-content: space-around;
+align-items: center;
+width: 95%; 
+margin: auto;
+border-radius: 8px;
+box-shadow: 0px 0px 10px #476ef7;
+margin-top: 15px;
+padding: 25px 0px;
+}
+
+#add-button{
+    background-color: #476ef7;
+    color: white;
+    font-size: x-large;
+    font-weight: 800;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+.inputs{
+    width: 30%;
+}
+.cards{
+    display: flex;
+    width: 95%;
+    margin: auto;
+    justify-content: space-between;
+    margin-top: 15px;
+    /* border-radius: 50px; */
+}
+.card{
+    background: #476ef7;
+    border: 0px;
+    height: 150px;
+    /* border-radius: 50px; */
+    width: 18rem;
+}
+.card-body{
+    color: white;
+}
+.Transcation-table
+{
+    border: 1px black solid;
+    width: 95%;
+    margin: auto;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 15px;
+    box-shadow: 0px 4px 4px rgba(0,0,0,0.5);
+    padding: 0px;
+    font-weight: 900;
+}
+#header-row{
+    background: #476ef7;
+    padding: 15px 0px;
+    justify-content: space-around;
+}
+#header-row th{
+    padding: 15px 10px;
+}
+.delete-button{
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+@media only screen and (max-width:768px) {
+    .header{
+        background: black;
+    }
+    .form-control{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        box-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+        
+    }
+    .inputs{
+        width: 75%;
+    }
+    #add-button{
+    background-color: black;
+    width: 75%;
+    border-radius: 8px;
+    }
+    .cards{
+    display: flex;
+    width: 95%;
+    margin: auto;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+
+    /* border-radius: 50px; */
+    }
+    .card{
+    background: black;
+    border: 0px;
+    height: 150px;
+    width: 150px;
+    
+    }
+    #header-row{
+    background: black;
+    color: white;
+    
+}
+    
+}
